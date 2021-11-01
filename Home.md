@@ -73,5 +73,5 @@ Code Snippets:
 ![](https://github.com/RithinPaul-Stack/ICpMobile2/blob/main/Screen%20Shots/26.png)
 ![](https://github.com/RithinPaul-Stack/ICpMobile2/blob/main/Screen%20Shots/27.png)
 
-Document Link: https://github.com/RithinPaul-Stack/ICpMobile2/wiki
-Video Link: https://umsystem.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=e53d315e-9729-480e-8d99-add3006e7a69
+Source code Link: https://github.com/UMKC-APL-WebMobileProgramming/ICP9-RithinPaul-Stack
+Video Report Link: https://umsystem.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=b7e36529-519d-4edd-a0f9-add300887851
