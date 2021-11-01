@@ -74,4 +74,4 @@ Code Snippets:
 ![](https://github.com/RithinPaul-Stack/ICpMobile2/blob/main/Screen%20Shots/27.png)
 
 Document Link: https://github.com/RithinPaul-Stack/ICpMobile2/wiki
-Video Link:
+Video Link: https://umsystem.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=e53d315e-9729-480e-8d99-add3006e7a69
